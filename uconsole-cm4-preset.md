@@ -1,4 +1,4 @@
-**add **content into
+**add **  content into
 ```
 /etc/xdg/lxpanel/LXDE-pi
 /etc/xdg/lxsession/LXDE-pi
